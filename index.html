@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Serenity Spa - Settings & Configuration">
+  <title>Serenity Spa — Settings</title>
+  <link rel="icon" type="image/png" href="spa-favicon2.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ===================== TOP HEADER BAR ===================== -->
+  <header class="top-header" role="banner">
+    <div class="header-left">
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="header-brand">
+        <i data-lucide="flower-2" class="brand-icon"></i>
+        <span class="brand-name">Serenity Spa</span>
+      </div>
+    </div>
+    <div class="header-center">
+      <h1 class="page-title">Settings</h1>
+    </div>
+    <div class="header-right">
+      <button class="icon-btn notification-btn" aria-label="Notifications">
+        <i data-lucide="bell"></i>
+        <span class="notification-badge">3</span>
+      </button>
+      <div class="user-avatar" aria-label="User menu" tabindex="0" role="button">
+        <span class="avatar-initials">JD</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== SIDEBAR OVERLAY ===================== -->
+  <div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+
+  <!-- ===================== MAIN LAYOUT ===================== -->
+  <div class="layout-wrapper">
+    <!-- ===================== SIDEBAR NAVIGATION ===================== -->
+    <aside class="sidebar" id="sidebar" role="navigation" aria-label="Settings navigation">
+      <nav>
+        <ul class="sidebar-nav" role="list">
+          <li>
+            <a href="#business-profile" class="nav-item active" data-section="business-profile" role="button" aria-current="page">
+              <i data-lucide="building-2"></i>
+              <span>Business Profile</span>
+            </a>
+          </li>
+          <li>
+            <a href="#services" class="nav-item" data-section="services" role="button">
+              <i data-lucide="sparkles"></i>
+              <span>Services &amp; Pricing</span>
+            </a>
+          </li>
+          <li>
+            <a href="#booking" class="nav-item" data-section="booking" role="button">
+              <i data-lucide="calendar-check"></i>
+              <span>Booking Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="#notifications" class="nav-item" data-section="notifications" role="button">
+              <i data-lucide="mail"></i>
+              <span>Notifications</span>
+            </a>
+          </li>
+          <li>
+            <a href="#payments" class="nav-item" data-section="payments" role="button">
+              <i data-lucide="credit-card"></i>
+              <span>Payment &amp; Billing</span>
+            </a>
+          </li>
+          <li>
+            <a href="#staff" class="nav-item" data-section="staff" role="button">
+              <i data-lucide="users"></i>
+              <span>Staff Management</span>
+            </a>
+          </li>
+          <li>
+            <a href="#appearance" class="nav-item" data-section="appearance" role="button">
+              <i data-lucide="palette"></i>
+              <span>Appearance</span>
+            </a>
+          </li>
+          <li>
+            <a href="#security" class="nav-item" data-section="security" role="button">
+              <i data-lucide="shield-check"></i>
+              <span>Privacy &amp; Security</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="#" class="nav-item sidebar-help">
+          <i data-lucide="help-circle"></i>
+          <span>Help &amp; Support</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ===================== MAIN CONTENT ===================== -->
+    <main class="main-content" id="mainContent" role="main">
+
+      <!-- ===== SECTION 1: BUSINESS PROFILE ===== -->
+      <section class="settings-section active" id="business-profile" aria-label="Business Profile">
+        <div class="section-header">
+          <h2>Business Profile</h2>
+          <p class="section-desc">Manage your spa's basic information, contact details, and operating hours.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="building-2"></i>
+            General Information
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="biz-name">Business Name <span class="required">*</span></label>
+              <input type="text" id="biz-name" value="Serenity Spa & Wellness" placeholder="Enter business name" required>
+              <span class="help-text">This name appears on bookings, invoices, and your public page.</span>
+            </div>
+            <div class="form-group">
+              <label for="biz-tagline">Tagline</label>
+              <input type="text" id="biz-tagline" value="Your Sanctuary of Calm" placeholder="A short tagline">
+            </div>
+            <div class="form-group full-width">
+              <label for="biz-description">Business Description</label>
+              <textarea id="biz-description" rows="3" placeholder="Describe your spa...">Nestled in the heart of downtown, Serenity Spa & Wellness offers a tranquil escape from the everyday. Our team of certified therapists provides personalized treatments using organic, sustainably sourced products.</textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="phone"></i>
+            Contact Information
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="biz-phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="biz-phone" value="(555) 234-5678" placeholder="(555) 000-0000" required>
+            </div>
+            <div class="form-group">
+              <label for="biz-email">Email Address <span class="required">*</span></label>
+              <input type="email" id="biz-email" value="hello@serenityspa.com" placeholder="email@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="biz-website">Website</label>
+              <input type="url" id="biz-website" value="https://www.serenityspa.com" placeholder="https://...">
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="map-pin"></i>
+            Business Address
+          </h3>
+          <div class="form-grid">
+            <div class="form-group full-width">
+              <label for="biz-street">Street Address</label>
+              <input type="text" id="biz-street" value="128 Willow Creek Boulevard" placeholder="Street address">
+            </div>
+            <div class="form-group">
+              <label for="biz-city">City <span class="required">*</span></label>
+              <input type="text" id="biz-city" value="Portland" placeholder="City" required>
+            </div>
+            <div class="form-group">
+              <label for="biz-state">State</label>
+              <input type="text" id="biz-state" value="OR" placeholder="State">
+            </div>
+            <div class="form-group">
+              <label for="biz-zip">ZIP Code <span class="required">*</span></label>
+              <input type="text" id="biz-zip" value="97201" placeholder="97201" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="clock"></i>
+            Business Hours
+          </h3>
+          <div class="table-wrapper">
+            <table class="data-table" aria-label="Business hours">
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Status</th>
+                  <th>Open</th>
+                  <th>Close</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Monday</td>
+                  <td>
+                    <label class="toggle-switch small" aria-label="Monday status">
+                      <input type="checkbox" checked>
+                      <span class="toggle-slider"></span>
+                    </label>
+                  </td>
+                  <td><input type="time" value="09:00" class="time-input"></td>
+                  <td><input type="time" value="19:00" class="time-input"></td>
+                </tr>
+                <tr>
+                  <td>Tuesday</td>
+                  <td>
+                    <label class="toggle-switch small" aria-label="Tuesday status">
+                      <input type="checkbox" checked>
+                      <span class="toggle-slider"></span>
+                    </label>
+                  </td>
+                  <td><input type="time" value="09:00" class="time-input"></td>
+                  <td><input type="time" value="19:00" class="time-input"></td>
+                </tr>
+                <tr>
+                  <td>Wednesday</td>
+                  <td>
+                    <label class="toggle-switch small" aria-label="Wednesday status">
+                      <input type="checkbox" checked>
+                      <span class="toggle-slider"></span>
+                    </label>
+                  </td>
+                  <td><input type="time" value="09:00" class="time-input"></td>
+                  <td><input type="time" value="20:00" class="time-input"></td>
+                </tr>
+                <tr>
+                  <td>Thursday</td>
+                  <td>
+                    <label class="toggle-switch small" aria-label="Thursday status">
+                      <input type="checkbox" checked>
+                      <span class="toggle-slider"></span>
+                    </label>
+                  </td>
+                  <td><input type="time" value="09:00" class="time-input"></td>
+                  <td><input type="time" value="20:00" class="time-input"></td>
+                </tr>
+                <tr>
+                  <td>Friday</td>
+                  <td>
+                    <label class="toggle-switch small" aria-label="Friday status">
+                      <input type="checkbox" checked>
+                      <span class="toggle-slider"></span>
+                    </label>
+                  </td>
+                  <td><input type="time" value="09:00" class="time-input"></td>
+                  <td><input type="time" value="20:00" class="time-input"></td>
+                </tr>
+                <tr>
+                  <td>Saturday</td>
+                  <td>
+                    <label class="toggle-switch small" aria-label="Saturday status">
+                      <input type="checkbox" checked>
+                      <span class="toggle-slider"></span>
+                    </label>
+                  </td>
+                  <td><input type="time" value="10:00" class="time-input"></td>
+                  <td><input type="time" value="18:00" class="time-input"></td>
+                </tr>
+                <tr>
+                  <td>Sunday</td>
+                  <td>
+                    <label class="toggle-switch small" aria-label="Sunday status">
+                      <input type="checkbox">
+                      <span class="toggle-slider"></span>
+                    </label>
+                  </td>
+                  <td><input type="time" value="10:00" class="time-input" disabled></td>
+                  <td><input type="time" value="16:00" class="time-input" disabled></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="image"></i>
+            Logo &amp; Branding
+          </h3>
+          <div class="form-group">
+            <label>Business Logo</label>
+            <div class="upload-area" id="logoUploadArea" role="button" tabindex="0" aria-label="Upload logo image">
+              <i data-lucide="upload-cloud" class="upload-icon"></i>
+              <p class="upload-text">Drag &amp; drop your logo here, or <strong>click to browse</strong></p>
+              <p class="upload-hint">PNG, JPG or SVG. Max 2MB. Recommended: 400&times;400px</p>
+              <input type="file" id="logoInput" accept="image/*" class="file-input-hidden" aria-label="Logo file input">
+            </div>
+            <div class="logo-preview" id="logoPreview">
+              <img src="" alt="Logo preview" id="logoPreviewImg" class="hidden">
+              <button class="btn btn-ghost btn-sm remove-logo-btn hidden" id="removeLogoBtn" aria-label="Remove logo">
+                <i data-lucide="x"></i> Remove
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelBiz">Cancel</button>
+          <button class="btn btn-primary" type="button" id="saveBiz">
+            <i data-lucide="check"></i> Save Changes
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== SECTION 2: SERVICES & PRICING ===== -->
+      <section class="settings-section" id="services" aria-label="Services & Pricing">
+        <div class="section-header">
+          <h2>Services &amp; Pricing</h2>
+          <p class="section-desc">Configure your service menu with categories, durations, and pricing.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header-row">
+            <h3 class="card-title">
+              <i data-lucide="sparkles"></i>
+              Service Menu
+            </h3>
+            <button class="btn btn-primary btn-sm" id="addServiceBtn" type="button">
+              <i data-lucide="plus"></i> Add Service
+            </button>
+          </div>
+          <div class="table-wrapper">
+            <table class="data-table" id="servicesTable" aria-label="Services list">
+              <thead>
+                <tr>
+                  <th>Service Name</th>
+                  <th>Category</th>
+                  <th>Duration</th>
+                  <th>Price</th>
+                  <th class="actions-col">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="servicesTableBody">
+                <tr>
+                  <td><input type="text" value="Swedish Massage" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage" selected>Massage</option>
+                      <option value="facial">Facial</option>
+                      <option value="body">Body Treatment</option>
+                      <option value="nail">Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness">Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="60" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="95" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><input type="text" value="Deep Tissue Massage" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage" selected>Massage</option>
+                      <option value="facial">Facial</option>
+                      <option value="body">Body Treatment</option>
+                      <option value="nail">Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness">Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="75" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="120" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><input type="text" value="Hot Stone Therapy" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage" selected>Massage</option>
+                      <option value="facial">Facial</option>
+                      <option value="body">Body Treatment</option>
+                      <option value="nail">Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness">Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="90" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="150" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><input type="text" value="Hydra Facial" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage">Massage</option>
+                      <option value="facial" selected>Facial</option>
+                      <option value="body">Body Treatment</option>
+                      <option value="nail">Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness">Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="45" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="85" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><input type="text" value="Anti-Aging Facial" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage">Massage</option>
+                      <option value="facial" selected>Facial</option>
+                      <option value="body">Body Treatment</option>
+                      <option value="nail">Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness">Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="60" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="110" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><input type="text" value="Body Wrap Detox" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage">Massage</option>
+                      <option value="facial">Facial</option>
+                      <option value="body" selected>Body Treatment</option>
+                      <option value="nail">Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness">Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="90" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="165" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><input type="text" value="Gel Manicure" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage">Massage</option>
+                      <option value="facial">Facial</option>
+                      <option value="body">Body Treatment</option>
+                      <option value="nail" selected>Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness">Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="45" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="55" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><input type="text" value="Guided Meditation" class="inline-input" aria-label="Service name"></td>
+                  <td>
+                    <select class="inline-select" aria-label="Category">
+                      <option value="massage">Massage</option>
+                      <option value="facial">Facial</option>
+                      <option value="body">Body Treatment</option>
+                      <option value="nail">Nail Care</option>
+                      <option value="hair">Hair Removal</option>
+                      <option value="wellness" selected>Wellness</option>
+                    </select>
+                  </td>
+                  <td><input type="number" value="30" min="15" step="15" class="inline-input inline-input-sm" aria-label="Duration"> <span class="unit">min</span></td>
+                  <td><span class="currency">$</span><input type="number" value="40" min="0" step="5" class="inline-input inline-input-sm" aria-label="Price"></td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit service" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Delete service" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelServices">Cancel</button>
+          <button class="btn btn-primary" type="button" id="saveServices">
+            <i data-lucide="check"></i> Save Services
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== SECTION 3: BOOKING SETTINGS ===== -->
+      <section class="settings-section" id="booking" aria-label="Booking Settings">
+        <div class="section-header">
+          <h2>Booking Settings</h2>
+          <p class="section-desc">Configure how clients book appointments, buffers, and cancellation policies.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="settings-2"></i>
+            Booking Rules
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="buffer-time">Buffer Time Between Appointments</label>
+              <select id="buffer-time" aria-label="Buffer time">
+                <option value="0">No buffer</option>
+                <option value="5">5 minutes</option>
+                <option value="10" selected>10 minutes</option>
+                <option value="15">15 minutes</option>
+                <option value="30">30 minutes</option>
+              </select>
+              <span class="help-text">Extra time between bookings for staff preparation.</span>
+            </div>
+            <div class="form-group">
+              <label for="min-notice">Minimum Booking Notice</label>
+              <select id="min-notice" aria-label="Minimum booking notice">
+                <option value="1">1 hour</option>
+                <option value="2">2 hours</option>
+                <option value="4" selected>4 hours</option>
+                <option value="8">8 hours</option>
+                <option value="24">24 hours</option>
+                <option value="48">48 hours</option>
+              </select>
+              <span class="help-text">How far in advance clients must book.</span>
+            </div>
+            <div class="form-group">
+              <label for="max-advance">Maximum Advance Booking</label>
+              <select id="max-advance" aria-label="Maximum advance booking">
+                <option value="7">1 week</option>
+                <option value="14">2 weeks</option>
+                <option value="30" selected>1 month</option>
+                <option value="60">2 months</option>
+                <option value="90">3 months</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="max-per-day">Max Bookings Per Day</label>
+              <input type="number" id="max-per-day" value="12" min="1" max="50" placeholder="e.g. 12">
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="toggle-right"></i>
+            Booking Options
+          </h3>
+          <div class="toggle-group">
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="auto-confirm">Auto-Confirm Bookings</label>
+                <p class="toggle-desc">Automatically confirm new bookings without manual review.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Auto-confirm bookings">
+                <input type="checkbox" id="auto-confirm" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="allow-online">Allow Online Booking</label>
+                <p class="toggle-desc">Enable clients to book directly from your website.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Allow online booking">
+                <input type="checkbox" id="allow-online" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="require-deposit">Require Deposit for Booking</label>
+                <p class="toggle-desc">Collect a deposit when clients book online.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Require deposit">
+                <input type="checkbox" id="require-deposit">
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="allow-waitlist">Enable Waitlist</label>
+                <p class="toggle-desc">Allow clients to join a waitlist for fully booked slots.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Enable waitlist">
+                <input type="checkbox" id="allow-waitlist" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="file-text"></i>
+            Cancellation Policy
+          </h3>
+          <div class="form-group full-width">
+            <label for="cancel-policy">Policy Text</label>
+            <textarea id="cancel-policy" rows="4">We understand that plans change. Cancellations made at least 24 hours in advance will receive a full refund. Cancellations within 24 hours will be charged 50% of the service price. No-shows will be charged the full amount. Late arrivals that shorten the service time will not be eligible for partial refunds.</textarea>
+            <span class="help-text">This policy will be shown to clients during the booking process.</span>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelBooking">Cancel</button>
+          <button class="btn btn-primary" type="button" id="saveBooking">
+            <i data-lucide="check"></i> Save Booking Settings
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== SECTION 4: NOTIFICATIONS ===== -->
+      <section class="settings-section" id="notifications" aria-label="Notifications">
+        <div class="section-header">
+          <h2>Notifications</h2>
+          <p class="section-desc">Manage how you and your clients receive booking updates and reminders.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="mail"></i>
+            Email Notifications (Staff)
+          </h3>
+          <div class="toggle-group">
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="email-new-booking">New Booking Alerts</label>
+                <p class="toggle-desc">Receive an email whenever a new booking is made.</p>
+              </div>
+              <label class="toggle-switch" aria-label="New booking email notifications">
+                <input type="checkbox" id="email-new-booking" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="email-cancellation">Cancellation Alerts</label>
+                <p class="toggle-desc">Get notified when a booking is cancelled.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Cancellation email notifications">
+                <input type="checkbox" id="email-cancellation" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="email-reminder">Booking Reminders</label>
+                <p class="toggle-desc">Receive reminders about upcoming appointments.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Reminder email notifications">
+                <input type="checkbox" id="email-reminder" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="email-daily">Daily Summary Report</label>
+                <p class="toggle-desc">Receive a daily email summarizing the day's schedule.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Daily summary email">
+                <input type="checkbox" id="email-daily">
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="smartphone"></i>
+            SMS Notifications
+          </h3>
+          <div class="toggle-group">
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="sms-new-booking">New Booking (Client)</label>
+                <p class="toggle-desc">Send an SMS to clients when they book an appointment.</p>
+              </div>
+              <label class="toggle-switch" aria-label="SMS new booking to client">
+                <input type="checkbox" id="sms-new-booking" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="sms-cancellation">Cancellation (Client)</label>
+                <p class="toggle-desc">Notify clients via SMS when their booking is cancelled.</p>
+              </div>
+              <label class="toggle-switch" aria-label="SMS cancellation to client">
+                <input type="checkbox" id="sms-cancellation" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="sms-reminder">Appointment Reminders (Client)</label>
+                <p class="toggle-desc">Send SMS reminders to clients before their appointment.</p>
+              </div>
+              <label class="toggle-switch" aria-label="SMS reminders to client">
+                <input type="checkbox" id="sms-reminder" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="alarm-clock"></i>
+            Reminder Timing
+          </h3>
+          <div class="form-group">
+            <label>Send reminder to client before appointment</label>
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="reminder-time" value="24" checked> 24 hours before
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="reminder-time" value="48"> 48 hours before
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="reminder-time" value="72"> 72 hours before
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="file-edit"></i>
+            Custom Email Templates
+          </h3>
+          <div class="form-group">
+            <label for="template-booking-confirm">Booking Confirmation Template</label>
+            <textarea id="template-booking-confirm" rows="4" class="email-template">Dear {{client_name}}, your appointment has been confirmed!
+
+Service: {{service_name}}
+Date: {{date}} at {{time}}
+Therapist: {{staff_name}}
+
+We look forward to seeing you at Serenity Spa. If you need to make changes, please call us at (555) 234-5678.
+
+Warm regards,
+The Serenity Spa Team</textarea>
+          </div>
+          <div class="form-group" style="margin-top:1rem;">
+            <label for="template-reminder">Reminder Template</label>
+            <textarea id="template-reminder" rows="4" class="email-template">Hi {{client_name}}, this is a friendly reminder about your upcoming appointment.
+
+Service: {{service_name}}
+Date: {{date}} at {{time}}
+
+See you soon!
+The Serenity Spa Team</textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelNotifications">Cancel</button>
+          <button class="btn btn-primary" type="button" id="saveNotifications">
+            <i data-lucide="check"></i> Save Notification Settings
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== SECTION 5: PAYMENT & BILLING ===== -->
+      <section class="settings-section" id="payments" aria-label="Payment & Billing">
+        <div class="section-header">
+          <h2>Payment &amp; Billing</h2>
+          <p class="section-desc">Configure accepted payment methods, taxes, and invoicing options.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="wallet"></i>
+            Accepted Payment Methods
+          </h3>
+          <div class="checkbox-group checkbox-group-grid">
+            <label class="checkbox-label card-check">
+              <input type="checkbox" name="payment-method" value="credit-card" checked>
+              <span class="checkmark"></span>
+              <i data-lucide="credit-card" class="check-icon"></i>
+              Credit / Debit Card
+            </label>
+            <label class="checkbox-label card-check">
+              <input type="checkbox" name="payment-method" value="cash" checked>
+              <span class="checkmark"></span>
+              <i data-lucide="banknote" class="check-icon"></i>
+              Cash
+            </label>
+            <label class="checkbox-label card-check">
+              <input type="checkbox" name="payment-method" value="check">
+              <span class="checkmark"></span>
+              <i data-lucide="file-text" class="check-icon"></i>
+              Check
+            </label>
+            <label class="checkbox-label card-check">
+              <input type="checkbox" name="payment-method" value="gift-card" checked>
+              <span class="checkmark"></span>
+              <i data-lucide="gift" class="check-icon"></i>
+              Gift Card
+            </label>
+            <label class="checkbox-label card-check">
+              <input type="checkbox" name="payment-method" value="apple-pay" checked>
+              <span class="checkmark"></span>
+              <i data-lucide="smartphone" class="check-icon"></i>
+              Apple Pay / Google Pay
+            </label>
+            <label class="checkbox-label card-check">
+              <input type="checkbox" name="payment-method" value="venmo">
+              <span class="checkmark"></span>
+              <i data-lucide="send" class="check-icon"></i>
+              Venmo / Zelle
+            </label>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="percent"></i>
+            Tax &amp; Pricing
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="tax-rate">Tax Rate (%)</label>
+              <input type="number" id="tax-rate" value="8.5" min="0" max="25" step="0.1" placeholder="e.g. 8.5">
+              <span class="help-text">Apply local sales tax rate for your area.</span>
+            </div>
+            <div class="form-group">
+              <label for="currency">Currency</label>
+              <select id="currency">
+                <option value="USD" selected>USD ($)</option>
+                <option value="EUR">EUR (&euro;)</option>
+                <option value="GBP">GBP (&pound;)</option>
+                <option value="CAD">CAD (C$)</option>
+                <option value="AUD">AUD (A$)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="heart"></i>
+            Gratuity Options
+          </h3>
+          <div class="toggle-group">
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="enable-gratuity">Enable Gratuity</label>
+                <p class="toggle-desc">Allow clients to add a tip during online checkout.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Enable gratuity">
+                <input type="checkbox" id="enable-gratuity" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:1rem;">
+            <label>Gratuity Percentage Options</label>
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="gratuity-pct" value="15" checked> 15%
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="gratuity-pct" value="18" checked> 18%
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="gratuity-pct" value="20" checked> 20%
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="gratuity-pct" value="25"> 25%
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="gratuity-pct" value="custom"> Custom amount
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="receipt"></i>
+            Invoice Settings
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="invoice-prefix">Invoice Number Prefix</label>
+              <input type="text" id="invoice-prefix" value="SS-" placeholder="e.g. SS-">
+            </div>
+            <div class="form-group">
+              <label for="invoice-start">Starting Invoice Number</label>
+              <input type="number" id="invoice-start" value="1001" min="1">
+            </div>
+            <div class="form-group">
+              <label for="invoice-due">Payment Due Days</label>
+              <select id="invoice-due">
+                <option value="0">Due on receipt</option>
+                <option value="7">7 days</option>
+                <option value="14" selected>14 days</option>
+                <option value="30">30 days</option>
+                <option value="60">60 days</option>
+              </select>
+            </div>
+            <div class="form-group full-width">
+              <label for="invoice-notes">Default Invoice Notes</label>
+              <textarea id="invoice-notes" rows="2" placeholder="Notes that appear on every invoice...">Thank you for choosing Serenity Spa & Wellness. We appreciate your business!</textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelPayments">Cancel</button>
+          <button class="btn btn-primary" type="button" id="savePayments">
+            <i data-lucide="check"></i> Save Payment Settings
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== SECTION 6: STAFF MANAGEMENT ===== -->
+      <section class="settings-section" id="staff" aria-label="Staff Management">
+        <div class="section-header">
+          <h2>Staff Management</h2>
+          <p class="section-desc">Add team members, assign roles, and manage staff schedules.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header-row">
+            <h3 class="card-title">
+              <i data-lucide="users"></i>
+              Team Members
+            </h3>
+            <button class="btn btn-primary btn-sm" id="addStaffBtn" type="button">
+              <i data-lucide="user-plus"></i> Add Staff Member
+            </button>
+          </div>
+          <div class="table-wrapper">
+            <table class="data-table" id="staffTable" aria-label="Staff list">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Role</th>
+                  <th>Email</th>
+                  <th>Phone</th>
+                  <th>Specialties</th>
+                  <th class="actions-col">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="staffTableBody">
+                <tr>
+                  <td>Emily Chen</td>
+                  <td><span class="badge badge-primary">Lead Therapist</span></td>
+                  <td>emily@serenityspa.com</td>
+                  <td>(555) 234-1001</td>
+                  <td>Deep Tissue, Hot Stone</td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit staff" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Remove staff" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Marcus Johnson</td>
+                  <td><span class="badge badge-secondary">Massage Therapist</span></td>
+                  <td>marcus@serenityspa.com</td>
+                  <td>(555) 234-1002</td>
+                  <td>Swedish, Sports Massage</td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit staff" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Remove staff" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Sofia Rodriguez</td>
+                  <td><span class="badge badge-secondary">Esthetician</span></td>
+                  <td>sofia@serenityspa.com</td>
+                  <td>(555) 234-1003</td>
+                  <td>Facials, Chemical Peels</td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit staff" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Remove staff" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Aisha Patel</td>
+                  <td><span class="badge badge-secondary">Nail Technician</span></td>
+                  <td>aisha@serenityspa.com</td>
+                  <td>(555) 234-1004</td>
+                  <td>Gel, Acrylic, Nail Art</td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit staff" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Remove staff" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>James Walker</td>
+                  <td><span class="badge badge-accent">Wellness Coach</span></td>
+                  <td>james@serenityspa.com</td>
+                  <td>(555) 234-1005</td>
+                  <td>Meditation, Reiki, Aromatherapy</td>
+                  <td class="actions-col">
+                    <button class="btn-icon edit-btn" aria-label="Edit staff" title="Edit"><i data-lucide="pencil"></i></button>
+                    <button class="btn-icon delete-btn" aria-label="Remove staff" title="Delete"><i data-lucide="trash-2"></i></button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Add Staff Member Form -->
+        <div class="card" id="addStaffForm" style="display:none;">
+          <h3 class="card-title">
+            <i data-lucide="user-plus"></i>
+            Add New Staff Member
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="staff-name">Full Name <span class="required">*</span></label>
+              <input type="text" id="staff-name" placeholder="e.g. Jane Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="staff-role">Role <span class="required">*</span></label>
+              <select id="staff-role">
+                <option value="">Select role...</option>
+                <option value="lead-therapist">Lead Therapist</option>
+                <option value="massage-therapist">Massage Therapist</option>
+                <option value="esthetician">Esthetician</option>
+                <option value="nail-technician">Nail Technician</option>
+                <option value="wellness-coach">Wellness Coach</option>
+                <option value="receptionist">Receptionist</option>
+                <option value="manager">Manager</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="staff-email">Email <span class="required">*</span></label>
+              <input type="email" id="staff-email" placeholder="jane@serenityspa.com" required>
+            </div>
+            <div class="form-group">
+              <label for="staff-phone">Phone <span class="required">*</span></label>
+              <input type="tel" id="staff-phone" placeholder="(555) 000-0000" required>
+            </div>
+            <div class="form-group full-width">
+              <label for="staff-specialties">Specialties</label>
+              <input type="text" id="staff-specialties" placeholder="e.g. Swedish, Deep Tissue, Hot Stone">
+              <span class="help-text">Separate multiple specialties with commas.</span>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-ghost" type="button" id="cancelAddStaff">Cancel</button>
+            <button class="btn btn-primary" type="button" id="confirmAddStaff">
+              <i data-lucide="user-plus"></i> Add Member
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="key"></i>
+            Staff Permissions
+          </h3>
+          <p class="card-subtitle">Configure default permissions for each staff role.</p>
+          <div class="table-wrapper">
+            <table class="data-table" aria-label="Staff permissions">
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Lead Therapist</th>
+                  <th>Therapist</th>
+                  <th>Esthetician</th>
+                  <th>Receptionist</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>View Schedule</td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                </tr>
+                <tr>
+                  <td>Manage Bookings</td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                </tr>
+                <tr>
+                  <td>View Client Details</td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                </tr>
+                <tr>
+                  <td>Access Settings</td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                </tr>
+                <tr>
+                  <td>Manage Staff</td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                </tr>
+                <tr>
+                  <td>View Reports</td>
+                  <td><label class="toggle-switch small"><input type="checkbox" checked><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                  <td><label class="toggle-switch small"><input type="checkbox"><span class="toggle-slider"></span></label></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelStaff">Cancel</button>
+          <button class="btn btn-primary" type="button" id="saveStaff">
+            <i data-lucide="check"></i> Save Staff Settings
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== SECTION 7: APPEARANCE & BRANDING ===== -->
+      <section class="settings-section" id="appearance" aria-label="Appearance & Branding">
+        <div class="section-header">
+          <h2>Appearance &amp; Branding</h2>
+          <p class="section-desc">Customize the look and feel of your spa's booking interface.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="palette"></i>
+            Brand Colors
+          </h3>
+          <div class="form-grid color-grid">
+            <div class="form-group color-field">
+              <label for="color-primary">Primary Color</label>
+              <div class="color-picker-row">
+                <input type="color" id="color-primary" value="#4A7C59" class="color-input" aria-label="Primary color picker">
+                <input type="text" id="color-primary-hex" value="#4A7C59" class="color-hex-input" placeholder="#4A7C59">
+              </div>
+            </div>
+            <div class="form-group color-field">
+              <label for="color-secondary">Secondary Color</label>
+              <div class="color-picker-row">
+                <input type="color" id="color-secondary" value="#C9A96E" class="color-input" aria-label="Secondary color picker">
+                <input type="text" id="color-secondary-hex" value="#C9A96E" class="color-hex-input" placeholder="#C9A96E">
+              </div>
+            </div>
+            <div class="form-group color-field">
+              <label for="color-accent">Accent Color</label>
+              <div class="color-picker-row">
+                <input type="color" id="color-accent" value="#B8A9C9" class="color-input" aria-label="Accent color picker">
+                <input type="text" id="color-accent-hex" value="#B8A9C9" class="color-hex-input" placeholder="#B8A9C9">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="type"></i>
+            Typography
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="font-heading">Heading Font</label>
+              <select id="font-heading">
+                <option value="Playfair Display" selected>Playfair Display</option>
+                <option value="Inter">Inter</option>
+                <option value="Georgia">Georgia</option>
+                <option value="Merriweather">Merriweather</option>
+                <option value="Lora">Lora</option>
+                <option value="Cormorant Garamond">Cormorant Garamond</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="font-body">Body Font</label>
+              <select id="font-body">
+                <option value="Inter" selected>Inter</option>
+                <option value="Playfair Display">Playfair Display</option>
+                <option value="Open Sans">Open Sans</option>
+                <option value="Lato">Lato</option>
+                <option value="Source Sans Pro">Source Sans Pro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="font-size">Base Font Size</label>
+              <select id="font-size">
+                <option value="14">14px</option>
+                <option value="15">15px</option>
+                <option value="16" selected>16px</option>
+                <option value="17">17px</option>
+                <option value="18">18px</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="moon"></i>
+            Display Preferences
+          </h3>
+          <div class="toggle-group">
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="dark-mode">Dark Mode</label>
+                <p class="toggle-desc">Switch between light and dark interface themes.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Dark mode toggle">
+                <input type="checkbox" id="dark-mode">
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="compact-mode">Compact Layout</label>
+                <p class="toggle-desc">Reduce spacing for a denser information display.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Compact layout toggle">
+                <input type="checkbox" id="compact-mode">
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="code-2"></i>
+            Custom CSS
+          </h3>
+          <div class="form-group">
+            <label for="custom-css">Custom Styles</label>
+            <textarea id="custom-css" rows="6" class="code-textarea" placeholder="/* Add your custom CSS here */" spellcheck="false">/* Serenity Spa custom overrides */
+.booking-page-header {
+  background: linear-gradient(135deg, #4A7C59, #3A6249);
+}
+
+.hero-section {
+  min-height: 400px;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(74, 124, 89, 0.15);
+}</textarea>
+            <span class="help-text">Advanced: Add custom CSS to further style your booking page.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="eye"></i>
+            Live Preview
+          </h3>
+          <div class="preview-container" id="livePreview">
+            <div class="preview-header-bar" id="previewHeader" style="background:#4A7C59;">
+              <span class="preview-brand-text">Serenity Spa & Wellness</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-hero">
+                <h3 class="preview-heading" style="font-family:'Playfair Display',serif;">Book Your Experience</h3>
+                <p class="preview-subtext">Your Sanctuary of Calm</p>
+                <div class="preview-btn" style="background:#4A7C59;">Book Now</div>
+              </div>
+              <div class="preview-cards-row">
+                <div class="preview-mini-card">
+                  <span class="preview-mini-icon" style="color:#4A7C59;">
+                    <i data-lucide="sparkles"></i>
+                  </span>
+                  <span>Massage</span>
+                </div>
+                <div class="preview-mini-card">
+                  <span class="preview-mini-icon" style="color:#C9A96E;">
+                    <i data-lucide="flower-2"></i>
+                  </span>
+                  <span>Facial</span>
+                </div>
+                <div class="preview-mini-card">
+                  <span class="preview-mini-icon" style="color:#B8A9C9;">
+                    <i data-lucide="heart"></i>
+                  </span>
+                  <span>Wellness</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelAppearance">Cancel</button>
+          <button class="btn btn-primary" type="button" id="saveAppearance">
+            <i data-lucide="check"></i> Save Appearance Settings
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== SECTION 8: PRIVACY & SECURITY ===== -->
+      <section class="settings-section" id="security" aria-label="Privacy & Security">
+        <div class="section-header">
+          <h2>Privacy &amp; Security</h2>
+          <p class="section-desc">Protect your business data and comply with privacy regulations.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="shield"></i>
+            Security Settings
+          </h3>
+          <div class="toggle-group">
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="two-factor">Two-Factor Authentication</label>
+                <p class="toggle-desc">Require a verification code in addition to your password when logging in.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Two-factor authentication toggle">
+                <input type="checkbox" id="two-factor" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="gdpr-compliance">GDPR Compliance Mode</label>
+                <p class="toggle-desc">Enable GDPR-required features like consent management and data portability.</p>
+              </div>
+              <label class="toggle-switch" aria-label="GDPR compliance toggle">
+                <input type="checkbox" id="gdpr-compliance" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <label for="encrypt-data">Encrypt Client Data</label>
+                <p class="toggle-desc">End-to-end encryption for all stored client information.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Encrypt client data toggle">
+                <input type="checkbox" id="encrypt-data" checked>
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+          </div>
+          <div class="form-grid" style="margin-top:1.5rem;">
+            <div class="form-group">
+              <label for="session-timeout">Session Timeout</label>
+              <select id="session-timeout">
+                <option value="15">15 minutes</option>
+                <option value="30" selected>30 minutes</option>
+                <option value="60">1 hour</option>
+                <option value="120">2 hours</option>
+                <option value="480">8 hours</option>
+              </select>
+              <span class="help-text">Automatically log out after period of inactivity.</span>
+            </div>
+            <div class="form-group">
+              <label for="data-retention">Data Retention Period</label>
+              <select id="data-retention">
+                <option value="365">1 year</option>
+                <option value="730" selected>2 years</option>
+                <option value="1095">3 years</option>
+                <option value="1825">5 years</option>
+                <option value="0">Indefinite</option>
+              </select>
+              <span class="help-text">How long to keep client records before archiving.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="file-check"></i>
+            Legal Documents
+          </h3>
+          <div class="form-group">
+            <label for="privacy-policy">Privacy Policy</label>
+            <textarea id="privacy-policy" rows="5" class="legal-textarea">Privacy Policy for Serenity Spa & Wellness
+
+Last updated: January 15, 2025
+
+1. Information We Collect
+We collect personal information that you provide when booking appointments, including your name, contact details, and service preferences. We also collect usage data when you interact with our website.
+
+2. How We Use Your Information
+Your information is used to schedule and manage appointments, send booking confirmations and reminders, improve our services, and communicate promotional offers (with your consent).
+
+3. Data Protection
+We implement industry-standard security measures to protect your personal information. All data is encrypted in transit and at rest.
+
+4. Your Rights
+You have the right to access, correct, delete, or port your personal data. Contact us at privacy@serenityspa.com to exercise these rights.
+
+5. Third-Party Services
+We may share data with trusted service providers (payment processors, email services) only as necessary to deliver our services.</textarea>
+          </div>
+          <div class="form-group" style="margin-top:1.5rem;">
+            <label for="terms-of-service">Terms of Service</label>
+            <textarea id="terms-of-service" rows="5" class="legal-textarea">Terms of Service for Serenity Spa & Wellness
+
+Last updated: January 15, 2025
+
+1. Service Agreement
+By using our booking platform, you agree to these terms and conditions. Our services are provided on an as-available basis.
+
+2. Booking Policy
+All bookings are subject to availability. We reserve the right to modify or cancel bookings due to unforeseen circumstances.
+
+3. Cancellation & Refunds
+Please refer to our cancellation policy for detailed information about refunds and cancellation procedures.
+
+4. Intellectual Property
+All content on this platform, including text, images, and branding, is the property of Serenity Spa & Wellness and is protected by copyright laws.
+
+5. Limitation of Liability
+Serenity Spa & Wellness is not liable for any indirect, incidental, or consequential damages arising from the use of our services.</textarea>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="database"></i>
+            Data Management
+          </h3>
+          <div class="data-actions">
+            <div class="data-action-row">
+              <div class="data-action-info">
+                <h4>Export All Data</h4>
+                <p>Download a complete copy of your business data in JSON format.</p>
+              </div>
+              <button class="btn btn-outline" type="button" id="exportDataBtn">
+                <i data-lucide="download"></i> Export Data
+              </button>
+            </div>
+            <div class="data-action-row">
+              <div class="data-action-info">
+                <h4>Export Client List</h4>
+                <p>Download client contact information as a CSV file.</p>
+              </div>
+              <button class="btn btn-outline" type="button" id="exportClientsBtn">
+                <i data-lucide="users"></i> Export Clients
+              </button>
+            </div>
+            <div class="data-action-row danger-row">
+              <div class="data-action-info">
+                <h4>Delete All Data</h4>
+                <p>Permanently remove all business and client data. This action cannot be undone.</p>
+              </div>
+              <button class="btn btn-danger" type="button" id="deleteDataBtn">
+                <i data-lucide="alert-triangle"></i> Delete All Data
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">
+            <i data-lucide="activity"></i>
+            Recent Activity Log
+          </h3>
+          <div class="activity-log">
+            <div class="activity-item">
+              <div class="activity-icon activity-success">
+                <i data-lucide="check-circle"></i>
+              </div>
+              <div class="activity-content">
+                <p class="activity-text"><strong>Settings updated</strong> — Business profile information saved.</p>
+                <span class="activity-time">2 hours ago by Jane Doe</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon activity-info">
+                <i data-lucide="log-in"></i>
+              </div>
+              <div class="activity-content">
+                <p class="activity-text"><strong>New login</strong> — Chrome on macOS, Portland, OR.</p>
+                <span class="activity-time">5 hours ago by Jane Doe</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon activity-warning">
+                <i data-lucide="shield-alert"></i>
+              </div>
+              <div class="activity-content">
+                <p class="activity-text"><strong>Password changed</strong> — Account password was updated.</p>
+                <span class="activity-time">1 day ago by Jane Doe</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon activity-success">
+                <i data-lucide="database"></i>
+              </div>
+              <div class="activity-content">
+                <p class="activity-text"><strong>Data exported</strong> — Full backup downloaded (2.4 MB).</p>
+                <span class="activity-time">3 days ago by Jane Doe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="cancelSecurity">Cancel</button>
+          <button class="btn btn-primary" type="button" id="saveSecurity">
+            <i data-lucide="check"></i> Save Security Settings
+          </button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ===================== TOAST NOTIFICATION ===================== -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ===================== CONFIRMATION MODAL ===================== -->
+  <div class="modal-overlay" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">Confirm Action</h3>
+        <button class="btn-icon modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modalMessage">Are you sure you want to proceed?</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" id="modalCancelBtn">Cancel</button>
+        <button class="btn btn-danger" id="modalConfirmBtn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
